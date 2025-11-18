@@ -1,0 +1,8 @@
+
+Suggested run order
+
+1. python data/generate_synthetic.py
+2. python etl/standardise.py
+3. python optimisation/align_optimizer.py
+4. python validation/validate_alignment.py
+5. streamlit run app/dashboard.py

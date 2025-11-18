@@ -1,0 +1,8 @@
+
+pandas
+numpy
+duckdb
+pulp
+scipy
+streamlit
+matplotlib
